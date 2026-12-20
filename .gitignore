@@ -1,0 +1,7 @@
+toolchain/
+build/
+tests/classes/
+*.keystore
+keystore.pass
+signing/
+*.apk

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GRIM VAULT icon: obsidian shield, emerald ring, keyhole core -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- shield body -->
+    <path
+        android:fillColor="#0B1116"
+        android:pathData="M54,14 L82,24 L82,52 C82,72 70,86 54,94 C38,86 26,72 26,52 L26,24 Z" />
+    <!-- shield emerald stroke -->
+    <path
+        android:strokeColor="#00E5A0"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,14 L82,24 L82,52 C82,72 70,86 54,94 C38,86 26,72 26,52 L26,24 Z" />
+    <!-- inner ring -->
+    <path
+        android:strokeColor="#00E5A0"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M54,34 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0" />
+    <!-- keyhole -->
+    <path
+        android:fillColor="#00E5A0"
+        android:pathData="M54,40 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path
+        android:fillColor="#00E5A0"
+        android:pathData="M51.8,43 L56.2,43 L57.6,56 L50.4,56 Z" />
+    <!-- grim eyes -->
+    <path
+        android:fillColor="#00E5A0"
+        android:pathData="M40,66 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path
+        android:fillColor="#00E5A0"
+        android:pathData="M68,66 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+</vector>
